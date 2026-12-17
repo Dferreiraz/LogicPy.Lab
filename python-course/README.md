@@ -57,17 +57,16 @@ O conteúdo está organizado em módulos, seguindo uma progressão dos fundament
 | **00 — Environment Setup** | Configuração do ambiente e ferramentas. | Concluído |
 | **01 — Fundamentals** | Variáveis, tipos de dados e operadores. | Concluído |
 | **02 — Control Flow** | Condicionais e laços de repetição. | Concluído |
-| **03 — Data Structures** | Strings, listas, tuplas, conjuntos e dicionários. | Concluído |
-| **04 — Functions** | Funções, parâmetros, argumentos e retornos. | Concluído |
+| **03 — Data Structures** | Listas, tuplas e dicionários. | Concluído |
+| **04 — Functions** | Funções, parâmetros, argumentos, retornos e escopo de variáveis. | Concluído |
 | **05 — Error Handling** | Exceções, tratamento de erros e validações. | Concluído |
 | **06 — Files and Data** | Arquivos e persistência de informações. | Concluído |
 | **07 — Libraries and APIs** | Bibliotecas externas, dependências e APIs (Pygame). | Concluído |
 | **08 — Modules and Packages** | Módulos, pacotes e organização do código. | Pendente |
 | **09 — Object-Oriented Programming** | Classes, objetos, atributos, métodos e OOP. | Pendente |
 | **10 — Advanced Python** | Recursos e conceitos avançados de Python. | Pendente |
-| **Projects** | Projetos práticos desenvolvidos durante o curso. | Mantido |
 
-> **Status:** os módulos 00 a 07 já possuem material registrado no repositório; os módulos 08 a 10 permanecem planejados. Projects mantém a organização existente.
+> **Status:** os módulos 00 a 07 já possuem material registrado no repositório; os módulos 08 a 10 permanecem planejados.
 
 ---
 
@@ -87,12 +86,8 @@ python-course/
 ├── 04-functions/
 ├── 05-error-handling/
 ├── 06-files-and-data/
-├── 07-libraries-and-apis/
-├── 08-modules-and-packages/
-├── 09-object-oriented-programming/
-├── 10-advanced-python/
-│
-└── projects/
+└── 07-libraries-and-apis/
+    └── requirements.txt
 ```
 
 Os diretórios poderão conter arquivos `.py`, exemplos, exercícios e outros materiais relacionados às atividades realizadas durante as aulas.
