@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Laboratório de Lógica de Programação e Desenvolvimento com Python</strong><br>
-  <em>Python • Fundamentos • Projetos práticos • Aprendizado contínuo</em>
+  <em>Python • Fundamentos • Exercícios • Projetos práticos • Desenvolvimento de jogos</em>
 </p>
 
 <p align="center">
@@ -14,10 +14,10 @@
 <p align="center">
   <a href="#-sobre-o-projeto">Sobre</a> •
   <a href="#-organização-do-repositório">Organização</a> •
-  <a href="#-projetos-práticos">Projetos</a> •
-  <a href="#-como-executar">Como executar</a> •
-  <br>
   <a href="#-conteúdos-estudados">Conteúdos</a> •
+  <a href="#-projetos-práticos">Projetos</a> •
+  <br>
+  <a href="#-como-executar">Como executar</a> •
   <a href="#-tecnologias">Tecnologias</a> •
   <a href="#-estrutura-do-repositório">Estrutura</a> •
   <a href="#-autor">Autor</a>
@@ -29,105 +29,116 @@
 
 O **LogicPy.Lab** é um repositório dedicado ao estudo da linguagem Python, à prática de lógica de programação e ao desenvolvimento gradual de aplicações.
 
-O laboratório reúne exercícios realizados durante o aprendizado da linguagem, conteúdos de cursos e projetos práticos independentes. A organização separa os estudos guiados das aplicações desenvolvidas para praticar e consolidar os conhecimentos.
+O laboratório centraliza exercícios realizados durante o curso de Programação em Python do **SENAI Frederico Jacob**, projetos práticos independentes e um espaço destinado a aplicações autorais. A organização separa o conteúdo de aprendizagem guiada dos projetos desenvolvidos para aplicar e consolidar os conhecimentos.
 
-A proposta é transformar conceitos teóricos em código, desenvolver o raciocínio lógico e construir uma base consistente para projetos de software cada vez mais completos.
+Além dos fundamentos da linguagem, o repositório já explora manipulação de arquivos, tratamento de exceções e desenvolvimento de jogos 2D com Pygame.
 
 ### 🎯 Objetivos
 
 - Consolidar os fundamentos da linguagem Python.
-- Desenvolver o raciocínio lógico e a resolução de problemas.
-- Praticar estruturas de dados, operadores e estruturas de controle.
-- Aplicar os conceitos estudados em exercícios e projetos funcionais.
-- Desenvolver aplicações interativas executadas pelo terminal (CLI).
+- Desenvolver raciocínio lógico e capacidade de resolução de problemas.
+- Praticar estruturas de dados, funções, modularização e tratamento de erros.
+- Trabalhar com leitura, escrita e persistência de dados em arquivos.
+- Conhecer bibliotecas externas e aplicá-las em projetos.
+- Desenvolver aplicações interativas para terminal (CLI) e experiências gráficas.
 - Aprimorar a organização, a legibilidade e a reutilização do código.
-- Registrar a evolução dos estudos em um único repositório.
+- Registrar a evolução dos estudos e dos projetos em um único repositório.
 
 ---
 
 ## 🗂 Organização do repositório
 
-O repositório está dividido em três áreas, cada uma com uma finalidade específica:
+O repositório está dividido em três áreas principais:
 
 | Diretório | Finalidade |
 |---|---|
-| **`python-course/`** | Exercícios e exemplos organizados por módulos de aprendizado da linguagem Python. |
-| **`practice-projects/`** | Projetos práticos desenvolvidos para aplicar os fundamentos estudados, incluindo atividades do Intensivão de Python da Hashtag Treinamentos. |
-| **`personal-projects/`** | Espaço reservado para aplicações autorais desenvolvidas de forma independente. |
+| **[`python-course/`](./python-course/)** | Exercícios, exemplos e atividades organizados por módulos do curso de Programação em Python do SENAI Frederico Jacob. |
+| **[`practice-projects/`](./practice-projects/)** | Aplicações independentes desenvolvidas para praticar os conceitos estudados, incluindo projetos relacionados ao Intensivão de Python da Hashtag Treinamentos. |
+| **[`personal-projects/`](./personal-projects/)** | Espaço reservado para aplicações autorais desenvolvidas a partir de ideias e objetivos próprios. |
+
+Cada área possui um README próprio com informações complementares e orientações específicas.
 
 ---
 
 ## 📚 Estudos — Python Course
 
-O diretório `python-course/` reúne exercícios e exemplos organizados por assunto, acompanhando a evolução dos estudos.
+O diretório [`python-course/`](./python-course/) reúne os exercícios e exemplos desenvolvidos durante o curso. Os conteúdos estão organizados em módulos numerados para acompanhar a progressão dos estudos.
 
-| Módulo | Conteúdo |
-|---|---|
-| **00 — Environment Setup** | Conhecendo o ambiente, execução de scripts, comentários, versão e instalação do Python. |
-| **01 — Fundamentals** | Variáveis, tipos de dados, conversão de tipos, entrada de dados, operadores aritméticos, relacionais, booleanos e precedência de operadores. |
-| **02 — Control Flow** | Estruturas condicionais, condições compostas, `match-case`, laços `for` e `while`, além de desafios de lógica. |
+| Módulo | Conteúdo | Acesso |
+|---|---|---|
+| **00 — Environment Setup** | Preparação do ambiente, execução de scripts, comentários, módulos `os`, `sys` e `platform`, identificação do interpretador e versão do Python. | [Ver módulo](./python-course/00-environment-setup/) |
+| **01 — Fundamentals** | Variáveis, tipos de dados, entrada de informações, conversão de tipos e operadores aritméticos, relacionais e booleanos, além de precedência. | [Ver módulo](./python-course/01-fundamentals/) |
+| **02 — Control Flow** | Condicionais `if/elif/else`, condições compostas, `match/case`, laços `for` e `while`, contadores, acumuladores e desafios. | [Ver módulo](./python-course/02-control-flow/) |
+| **03 — Data Structures** | Listas, tuplas e dicionários; criação, acesso, modificação, iteração e operações com coleções. | [Ver módulo](./python-course/03-data-structures/) |
+| **04 — Functions** | Definição e reutilização de funções, parâmetros, argumentos, retorno de valores e escopo local e global. | [Ver módulo](./python-course/04-functions/) |
+| **05 — Error Handling** | Exceções, `try/except/else/finally`, erros específicos, `raise` e validação de entradas. | [Ver módulo](./python-course/05-error-handling/) |
+| **06 — Files and Data** | Leitura, escrita e acréscimo de conteúdo em arquivos, persistência de informações e tratamento de erros de arquivo. | [Ver módulo](./python-course/06-files-and-data/) |
+| **07 — Libraries and APIs** | Introdução ao Pygame, criação de janelas, eventos, desenho, movimento, colisões, elementos de jogo e gerenciamento de estado. | [Ver módulo](./python-course/07-libraries-and-apis/) |
 
-Os exemplos são mantidos em arquivos independentes para facilitar a consulta e a execução de cada tópico.
+Os módulos **00 a 07 possuem material registrado** no repositório. O planejamento de conteúdos futuros pode ser acompanhado no [README do Python Course](./python-course/README.md).
+
+### 🎮 Estudos com Pygame
+
+O módulo 07 marca a introdução ao desenvolvimento de jogos com interface gráfica. Atualmente, os exercícios estão organizados em:
+
+- **01 — Pygame Fundamentals:** janelas, cores, formas geométricas, eventos de teclado e mouse e movimentação de objetos.
+- **02 — Game Mechanics:** exemplos de mecânicas como pontuação, itens, temas, vidas, colisões e escudo.
+- **Base:** estrutura inicial de uma aplicação Pygame.
+
+Esse conteúdo utiliza uma dependência externa, documentada em [`requirements.txt`](./python-course/07-libraries-and-apis/requirements.txt).
 
 ---
 
 ## 🚀 Projetos práticos
 
-O diretório `practice-projects/` reúne aplicações independentes desenvolvidas para exercitar conceitos de programação em situações práticas.
+O diretório [`practice-projects/`](./practice-projects/) reúne aplicações desenvolvidas para transformar os conceitos estudados em programas funcionais.
 
-| Projeto | Descrição | Principais conceitos |
+| Projeto | Descrição | Conceitos praticados |
 |---|---|---|
-| **[Guessing Game](./practice-projects/guessing-game/)** | Jogo de adivinhação no qual o usuário tenta descobrir um número secreto. | Laços `while`, condicionais, módulo `random`, validação e controle de tentativas. |
-| **[Password Manager](./practice-projects/password-manager/)** | Gerador de senhas aleatórias com quantidade, comprimento e complexidade configuráveis. | Strings, módulos `random` e `string`, funções, parâmetros e validação. |
-| **[ATM Simulator](./practice-projects/atm/)** | Simulador de caixa eletrônico com consulta de saldo, depósitos e saques. | Regras de negócio, funções, condicionais, validação e gerenciamento de estado. |
-| **[Tic-Tac-Toe](./practice-projects/tic-tac-toe/)** | Jogo da velha para dois jogadores, com alternância de turnos e identificação de vitória ou empate. | Listas, índices, algoritmos, laços, validação e controle de estado. |
+| **[Guessing Game](./practice-projects/guessing-game/)** | Jogo de adivinhação com número secreto, dicas, contador de tentativas e possibilidade de iniciar outra partida. | `while`, condicionais, módulo `random`, funções, validação e controle de estado. |
+| **[Password Manager](./practice-projects/password-manager/)** | Gerador de senhas com quantidade, comprimento e inclusão opcional de caracteres especiais configuráveis. | Strings, módulos `random` e `string`, funções, parâmetros, laços e validação. |
+| **[ATM Simulator](./practice-projects/atm/)** | Simulador de caixa eletrônico com consulta de saldo, depósitos, saques e menu interativo. | Funções, condicionais, laços, validação, formatação monetária e regras de negócio. |
+| **[Tic-Tac-Toe](./practice-projects/tic-tac-toe/)** | Jogo da velha para dois jogadores, com alternância de turnos, validação de jogadas, vitória e empate. | Listas, índices, algoritmos, funções, laços e gerenciamento de estado. |
 
-Cada projeto possui um README próprio com sua proposta, funcionalidades, conceitos praticados e instruções de execução.
+Cada projeto possui um README próprio com sua proposta, funcionalidades, conceitos praticados, tecnologias e instruções de execução.
 
 ---
 
 ## 🧪 Projetos pessoais
 
-O diretório `personal-projects/` será utilizado para reunir aplicações autorais, criadas a partir de ideias próprias e com objetivos específicos.
+O diretório [`personal-projects/`](./personal-projects/) está reservado para aplicações autorais desenvolvidas de forma independente.
 
-Esse espaço permitirá explorar novos recursos da linguagem, bibliotecas, organização de aplicações e conceitos de desenvolvimento de software. Novos projetos serão documentados individualmente conforme forem desenvolvidos.
+A proposta é utilizar esse espaço para explorar ideias próprias, experimentar bibliotecas e tecnologias, aplicar os conhecimentos adquiridos e desenvolver projetos com diferentes níveis de complexidade. Os projetos serão documentados individualmente à medida que forem iniciados.
 
 ---
 
 ## 🧠 Conteúdos estudados
 
-Os conteúdos presentes no laboratório abrangem diferentes fundamentos da programação.
+Os materiais atuais abrangem diferentes etapas do desenvolvimento com Python.
 
-**Fundamentos da linguagem**
-
-- Variáveis, constantes e tipos de dados.
+**Fundamentos e lógica**
+- Variáveis, tipos de dados e conversão de tipos.
 - Entrada e saída de informações.
-- Conversão de tipos.
-- Comentários e legibilidade do código.
+- Operadores aritméticos, relacionais e lógicos.
+- Precedência de operadores e avaliação de expressões.
+- Estruturas condicionais e laços de repetição.
 
-**Operadores e lógica**
+**Estruturas e organização**
+- Listas, tuplas e dicionários.
+- Índices, slicing, iteração e operações com coleções.
+- Funções, parâmetros, argumentos e valores de retorno.
+- Escopo de variáveis e reutilização de código.
 
-- Operadores aritméticos.
-- Operadores relacionais.
-- Operadores lógicos e booleanos.
-- Precedência de operadores.
-- Construção e avaliação de expressões.
+**Robustez e persistência**
+- Tratamento de exceções e validação de entradas.
+- Leitura e escrita de arquivos.
+- Persistência de informações em arquivos de texto.
+- Organização de menus e aplicações CLI.
 
-**Estruturas de controle**
-
-- Condicionais (`if`, `elif` e `else`).
-- Estruturas `match-case`.
-- Laços de repetição (`for` e `while`).
-- Condições compostas e controle de fluxo.
-
-**Aplicações e resolução de problemas**
-
-- Funções e modularização.
-- Manipulação de strings, listas e dicionários.
-- Geração de valores aleatórios.
-- Validação de entradas e tratamento de exceções.
-- Menus interativos e aplicações CLI.
-- Implementação de regras de negócio e lógica de jogos.
+**Bibliotecas e desenvolvimento de jogos**
+- Importação e utilização de módulos.
+- Pygame: janelas, eventos, desenho e controle de FPS.
+- Movimento, colisões, pontuação, vidas e mecânicas de jogo.
 
 ---
 
@@ -135,19 +146,18 @@ Os conteúdos presentes no laboratório abrangem diferentes fundamentos da progr
 
 ### Linguagem e bibliotecas
 
-- **Python 3** — Linguagem utilizada nos exercícios e projetos.
-- **Biblioteca padrão do Python** — Recursos nativos utilizados nas aplicações.
-- **`random`** — Geração de números e seleção aleatória de caracteres.
-- **`string`** — Conjuntos de caracteres utilizados na geração de senhas.
+- **Python 3.x** — Linguagem utilizada nos exercícios e projetos.
+- **Biblioteca padrão do Python** — Recursos nativos para lógica, manipulação de dados, arquivos e interação com o terminal.
+- **`random`** — Geração de valores e escolhas aleatórias.
+- **`string`** — Conjuntos de caracteres utilizados no gerador de senhas.
+- **Pygame** — Biblioteca utilizada nos exercícios gráficos e de mecânicas de jogos.
 
 ### Ferramentas
 
 - **Visual Studio Code** — Ambiente de desenvolvimento.
 - **Terminal / CLI** — Execução dos scripts e interação com as aplicações.
 - **Git** — Controle de versão.
-- **GitHub** — Hospedagem e acompanhamento da evolução do laboratório.
-
-> Os projetos atuais não exigem a instalação de bibliotecas externas. Caso novos projetos utilizem dependências adicionais, suas instruções serão documentadas nos respectivos diretórios.
+- **GitHub** — Hospedagem do código e acompanhamento da evolução do laboratório.
 
 ---
 
@@ -156,6 +166,7 @@ Os conteúdos presentes no laboratório abrangem diferentes fundamentos da progr
 - Python 3 instalado.
 - Git instalado para clonar o repositório.
 - Terminal ou prompt de comando.
+- Pygame instalado para executar os exercícios do módulo 07.
 
 Verifique a instalação do Python:
 
@@ -193,13 +204,13 @@ code .
 
 ### 4. Execute um exercício ou projeto
 
-Os arquivos de estudo podem ser executados individualmente. Por exemplo:
+Os arquivos de estudo podem ser executados individualmente a partir da raiz do repositório. Por exemplo:
 
 ```bash
 python python-course/01-fundamentals/variables-and-types/user_input.py
 ```
 
-Para iniciar um dos projetos práticos, execute seu arquivo principal a partir da raiz do repositório:
+Para executar um projeto prático:
 
 **Guessing Game**
 
@@ -225,32 +236,35 @@ python practice-projects/atm/main.py
 python practice-projects/tic-tac-toe/main.py
 ```
 
-> **Observação:** dependendo do sistema operacional e da instalação do Python, utilize `python3` no lugar de `python`. Os caminhos acima consideram que os comandos são executados a partir da pasta raiz do repositório.
+### 5. Instale a dependência do módulo 07 (Pygame)
+
+A instalação é necessária apenas para executar os exercícios que utilizam Pygame:
+
+```bash
+python -m pip install -r python-course/07-libraries-and-apis/requirements.txt
+```
+
+Depois, execute um dos arquivos do módulo, por exemplo:
+
+```bash
+python python-course/07-libraries-and-apis/01-pygame-fundamentals/window.py
+```
+
+> **Observação:** dependendo do sistema operacional e da instalação do Python, utilize `python3` no lugar de `python`. Os caminhos acima consideram que os comandos são executados a partir da raiz do repositório.
 
 ---
 
 ## 📂 Estrutura do repositório
 
-A estrutura abaixo representa a organização atual dos diretórios e dos principais arquivos:
+A árvore abaixo representa os diretórios e arquivos versionados na branch principal no momento desta atualização.
 
 ```text
 LogicPy.Lab/
-│
-├── python-course/
-│   ├── 00-environment-setup/
-│   ├── 01-fundamentals/
-│   │   ├── arithmetic-operators/
-│   │   ├── boolean-operators/
-│   │   ├── operator-precedence/
-│   │   ├── relational-operators/
-│   │   └── variables-and-types/
-│   └── 02-control-flow/
-│       ├── challenge/
-│       ├── conditionals/
-│       ├── loops/
-│       └── match-case/
-│
+├── README.md
+├── personal-projects/
+│   └── README.md
 ├── practice-projects/
+│   ├── README.md
 │   ├── atm/
 │   │   ├── README.md
 │   │   └── main.py
@@ -260,18 +274,168 @@ LogicPy.Lab/
 │   ├── password-manager/
 │   │   ├── README.md
 │   │   └── main.py
-│   ├── tic-tac-toe/
-│   │   ├── README.md
-│   │   └── main.py
-│   └── README.md
-│
-├── personal-projects/
-│   └── README.md
-│
-└── README.md
+│   └── tic-tac-toe/
+│       ├── README.md
+│       └── main.py
+└── python-course/
+    ├── 00-environment-setup/
+    │   ├── README.md
+    │   ├── comment_code.py
+    │   ├── find_python.py
+    │   ├── for_lines.py
+    │   ├── hello_ambient.py
+    │   ├── my_computer.py
+    │   ├── version_python.py
+    │   └── welcome_banner.py
+    ├── 01-fundamentals/
+    │   ├── README.md
+    │   ├── arithmetic-operators/
+    │   │   ├── README.md
+    │   │   ├── arithmetic_operators.py
+    │   │   ├── potency.py
+    │   │   └── rest_division.py
+    │   ├── boolean-operators/
+    │   │   ├── README.md
+    │   │   ├── can_i_drive.py
+    │   │   ├── combination_of_operators.py
+    │   │   ├── operated_and.py
+    │   │   ├── operated_not.py
+    │   │   ├── operated_or.py
+    │   │   ├── true_false.py
+    │   │   ├── truth_table_and.py
+    │   │   └── truth_table_or.py
+    │   ├── operator-precedence/
+    │   │   ├── README.md
+    │   │   ├── logical_with_comparison.py
+    │   │   └── precedence.py
+    │   ├── relational-operators/
+    │   │   ├── README.md
+    │   │   ├── comparing.py
+    │   │   └── relational.py
+    │   └── variables-and-types/
+    │       ├── README.md
+    │       ├── changing_the_value.py
+    │       ├── save_value.py
+    │       ├── type_conversion.py
+    │       ├── use_variables_together.py
+    │       └── user_input.py
+    ├── 02-control-flow/
+    │   ├── README.md
+    │   ├── challenge/
+    │   │   ├── README.md
+    │   │   ├── conditional_python_challenge.py
+    │   │   └── conditional_python_challenge_version_teacher.py
+    │   ├── conditionals/
+    │   │   ├── README.md
+    │   │   ├── age_group.py
+    │   │   ├── calculation_type_if.py
+    │   │   ├── compound_condition.py
+    │   │   ├── grade_classification.py
+    │   │   ├── greater_than_two.py
+    │   │   ├── if_else.py
+    │   │   ├── if_simple.py
+    │   │   └── simple_login.py
+    │   ├── loops/
+    │   │   ├── README.md
+    │   │   ├── countdown_for.py
+    │   │   ├── even_number_count_for.py
+    │   │   ├── for_accumulator.py
+    │   │   ├── for_basic.py
+    │   │   ├── for_with_interval.py
+    │   │   ├── mathematical_while.py
+    │   │   ├── multiplication_table_while.py
+    │   │   ├── user_mathematical_while.py
+    │   │   ├── while_basic.py
+    │   │   ├── while_boolean.py
+    │   │   └── while_option.py
+    │   └── match-case/
+    │       ├── README.md
+    │       └── calculator_match.py
+    ├── 03-data-structures/
+    │   ├── README.md
+    │   ├── dictionaries/
+    │   │   ├── README.md
+    │   │   ├── agenda.py
+    │   │   ├── basic_dictionary.py
+    │   │   └── scroll_through_dictionary.py
+    │   ├── lists/
+    │   │   ├── README.md
+    │   │   ├── accessing_items.py
+    │   │   ├── average_calculation.py
+    │   │   ├── create_list.py
+    │   │   ├── list_of_numbers.py
+    │   │   ├── list_without_quantity.py
+    │   │   ├── modify_list.py
+    │   │   ├── scroll_through_list.py
+    │   │   ├── shopping_list.py
+    │   │   └── slicing.py
+    │   └── tuples/
+    │       ├── README.md
+    │       └── basic_tuple.py
+    ├── 04-functions/
+    │   ├── README.md
+    │   ├── calculator_with_function.py
+    │   ├── first_function().py
+    │   ├── function_ with_argument.py
+    │   ├── function_with_decision.py
+    │   ├── function_with_return.py
+    │   ├── multiple_arguments.py
+    │   ├── print_vs_return.py
+    │   ├── reusing.py
+    │   └── scope/
+    │       ├── README.md
+    │       ├── best_return.py
+    │       ├── global_variable.py
+    │       ├── global_word.py
+    │       ├── local_does_not_leak.py
+    │       ├── local_variable.py
+    │       ├── parameter_and_local.py
+    │       ├── read_global.py
+    │       ├── same_name.py
+    │       ├── scope_in_practice.py
+    │       └── try_change_global.py
+    ├── 05-error-handling/
+    │   ├── README.md
+    │   ├── break_error.py
+    │   ├── custom_error.py
+    │   ├── division_by_zero.py
+    │   ├── else_finally.py
+    │   ├── error_type.py
+    │   ├── safe_calculator.py
+    │   ├── try_except.py
+    │   ├── valid_age.py
+    │   └── validate_with_loop.py
+    ├── 06-files-and-data/
+    │   ├── README.md
+    │   ├── diary.py
+    │   ├── file_agenda.py
+    │   ├── file_average.py
+    │   ├── read_file.py
+    │   ├── read_lines.py
+    │   ├── safe_file.py
+    │   ├── save_multiple_grades.py
+    │   ├── save_name.py
+    │   └── write_file.py
+    ├── 07-libraries-and-apis/
+    │   ├── 01-pygame-fundamentals/
+    │   │   ├── change_color.py
+    │   │   ├── draw_on_click.py
+    │   │   ├── flag.py
+    │   │   ├── geometric_shapes.py
+    │   │   ├── key_event.py
+    │   │   ├── move_square.py
+    │   │   └── window.py
+    │   ├── 02-game-mechanics/
+    │   │   ├── golden_star.py
+    │   │   ├── high_score.py
+    │   │   ├── shield.py
+    │   │   └── themes_and_colors.py
+    │   ├── README.md
+    │   ├── base/
+    │   │   └── base.py
+    │   └── requirements.txt
+    └── README.md
 ```
-
-> A estrutura pode ser ampliada conforme novos conteúdos, exercícios e projetos forem adicionados ao laboratório.
 
 ---
 
