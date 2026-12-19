@@ -1,6 +1,7 @@
 # MELHORIAS DO "GUARDIÃO ESTELAR" - 03 de 10 (Nível: Fácil)
 # Guardar o RECORDE da sessão: sempre que os pontos passam do recorde, atualiza.
 # Também mostra "NOVO RECORDE!" quando acontece. (Setas movem; R zera os pontos.)
+
 import pygame, random
 pygame.init()
 L, A = 600, 600
