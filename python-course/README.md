@@ -86,8 +86,13 @@ python-course/
 ├── 04-functions/
 ├── 05-error-handling/
 ├── 06-files-and-data/
-└── 07-libraries-and-apis/
-    └── requirements.txt
+├── 07-libraries-and-apis/
+│   ├── 01-pygame-fundamentals/
+│   ├── 02-game-mechanics/
+│   ├── 03-advanced-mechanics/
+│   └── requirements.txt
+└── projects/
+    └── guardiao-estelar/
 ```
 
 Os diretórios poderão conter arquivos `.py`, exemplos, exercícios e outros materiais relacionados às atividades realizadas durante as aulas.

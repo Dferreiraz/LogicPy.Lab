@@ -73,7 +73,7 @@ O diretório [`python-course/`](./python-course/) reúne os exercícios e exempl
 | **04 — Functions** | Definição e reutilização de funções, parâmetros, argumentos, retorno de valores e escopo local e global. | [Ver módulo](./python-course/04-functions/) |
 | **05 — Error Handling** | Exceções, `try/except/else/finally`, erros específicos, `raise` e validação de entradas. | [Ver módulo](./python-course/05-error-handling/) |
 | **06 — Files and Data** | Leitura, escrita e acréscimo de conteúdo em arquivos, persistência de informações e tratamento de erros de arquivo. | [Ver módulo](./python-course/06-files-and-data/) |
-| **07 — Libraries and APIs** | Introdução ao Pygame, criação de janelas, eventos, desenho, movimento, colisões, elementos de jogo e gerenciamento de estado. | [Ver módulo](./python-course/07-libraries-and-apis/) |
+| **07 — Libraries and APIs** | Introdução ao Pygame, criação de janelas, eventos, desenho, movimento, colisões, elementos de jogo e gerenciamento de estado; mecânicas avançadas e jogo completo. | [Ver módulo](./python-course/07-libraries-and-apis/) |
 
 Os módulos **00 a 07 estão concluídos** e possuem material registrado no repositório. O planejamento de conteúdos futuros pode ser acompanhado no [README do Python Course](./python-course/README.md).
 
@@ -94,7 +94,10 @@ O módulo 07 marca a introdução ao desenvolvimento de jogos com interface grá
 
 - **01 — Pygame Fundamentals:** janelas, cores, formas geométricas, eventos de teclado e mouse e movimentação de objetos.
 - **02 — Game Mechanics:** exemplos de mecânicas como pontuação, itens, temas, vidas, colisões e escudo.
+- **03 — Advanced Mechanics:** invulnerabilidade, dificuldade progressiva, recorde persistente, estados de jogo e som/feedback.
 - **Base:** estrutura inicial de uma aplicação Pygame.
+
+O jogo completo que reúne essas mecânicas está em [`python-course/projects/guardiao-estelar/`](./python-course/projects/guardiao-estelar/).
 
 Esse conteúdo utiliza uma dependência externa, documentada em [`requirements.txt`](./python-course/07-libraries-and-apis/requirements.txt).
 
@@ -448,11 +451,28 @@ LogicPy.Lab/
     │   │   ├── high_score.py
     │   │   ├── shield.py
     │   │   └── themes_and_colors.py
+    │   ├── 03-advanced-mechanics/
+    │   │   ├── README.md
+    │   │   ├── difficulty.py
+    │   │   ├── game_states.py
+    │   │   ├── invulnerability.py
+    │   │   ├── persistent_score.py
+    │   │   └── sound_and_feedback.py
     │   ├── README.md
     │   ├── base/
     │   │   ├── README.md
     │   │   └── base.py
     │   └── requirements.txt
+    ├── projects/
+    │   └── guardiao-estelar/
+    │       ├── README.md
+    │       ├── audio.py
+    │       ├── config.py
+    │       ├── entities.py
+    │       ├── game.py
+    │       ├── main.py
+    │       ├── storage.py
+    │       └── ui.py
     └── README.md
 ```
 

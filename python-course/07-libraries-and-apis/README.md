@@ -34,6 +34,19 @@ Pygame module - Python course lessons 12 to 14. Lesson 14 has no registered mate
 | `02-game-mechanics/high_score.py` | Tracks the session high score and resets it with `R` |
 | `02-game-mechanics/themes_and_colors.py` | Switches color themes stored in a dictionary |
 
+## Advanced mechanics (autonomous study)
+
+`03-advanced-mechanics/` adds five self-contained demos: invulnerability,
+progressive difficulty, persistent score, game states and sound/feedback.
+See its [README](03-advanced-mechanics/README.md) for the file table.
+
+## Complete game
+
+The final project lives in
+[`python-course/projects/guardiao-estelar/`](../projects/guardiao-estelar/):
+it consolidates the mechanics above into a playable game with menu, HUD,
+shield, lives, difficulty and a persistent high score.
+
 ## Setup
 
 ```bash

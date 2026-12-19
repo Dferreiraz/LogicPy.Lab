@@ -1,0 +1,60 @@
+"""Constantes e configuração do Guardião Estelar."""
+
+from pathlib import Path
+
+# --- Janela ---
+LARGURA_TELA = 600
+ALTURA_TELA = 600
+FPS = 60
+TITULO = "Guardião Estelar"
+
+# --- Caminhos ---
+BASE_DIR = Path(__file__).resolve().parent
+ARQUIVO_RECORDE = BASE_DIR / "high_score.json"
+
+# --- Cores ---
+FUNDO = (12, 14, 28)
+BRANCO = (240, 240, 240)
+COR_TEXTO = (220, 220, 220)
+COR_DOURADA = (255, 215, 60)
+COR_ESTRELA = (220, 235, 255)
+COR_DANO = (255, 90, 90)
+COR_ESCUDO = (120, 200, 255)
+COR_SUCESSO = (120, 230, 120)
+COR_AVISO = (255, 190, 80)
+
+# --- Nave ---
+TAMANHO_NAVE = 50
+VELOCIDADE_NAVE = 7
+
+# --- Meteoros e dificuldade ---
+VELOCIDADE_METEORO_BASE = 4
+INCREMENTO_VELOCIDADE = 1
+VELOCIDADE_METEORO_MAX = 12
+METEOROS_INICIAIS = 4
+METEOROS_MAX = 10
+INTERVALO_DIFICULDADE_MS = 15_000
+
+# --- Estrelas ---
+ESTRELAS_INICIAIS = 5
+VELOCIDADE_ESTRELA = 5
+VALOR_ESTRELA = 10
+VALOR_ESTRELA_DOURADA = 50
+CHANCE_DOURADA = 5  # 1 em 5
+
+# --- Vida, escudo e invulnerabilidade ---
+VIDAS_INICIAIS = 3
+ESCUDO_DURACAO_MS = 3_000
+ESCUDO_COOLDOWN_MS = 5_000
+INVULNERABILIDADE_MS = 1_500
+PISCA_INTERVALO_MS = 100
+
+# --- Feedback e tempos de interface ---
+FLASH_DURACAO_MS = 120
+AVISO_RECORDE_MS = 2_000
+DURACAO_TEXTO_MS = 900
+
+# --- Fontes ---
+FONTE_PEQUENA = 20
+FONTE_MEDIA = 28
+FONTE_TITULO = 64
