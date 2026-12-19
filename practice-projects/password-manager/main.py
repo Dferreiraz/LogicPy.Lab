@@ -14,10 +14,10 @@ import string
 def gerar_senha(comprimento: int = 12, usar_especiais: bool = True) -> str:
     """Gera uma senha aleatória e segura."""
     caracteres = string.ascii_letters + string.digits
-    
+
     if usar_especiais:
         caracteres += string.punctuation
-    
+
     return "".join(random.choice(caracteres) for _ in range(comprimento))
 
 
@@ -27,7 +27,10 @@ def validar_comprimento(valor: str) -> int:
         comprimento = int(valor)
         if 6 <= comprimento <= 50:
             return comprimento
-        print("[AVISO] O comprimento deve estar entre 6 e 50 caracteres. Usando padrão (12).")
+        print(
+            "[AVISO] O comprimento deve estar entre 6 e 50 caracteres. "
+            "Usando padrão (12)."
+        )
         return 12
     except ValueError:
         print("[ERRO] Entrada inválida! Usando comprimento padrão (12).")
@@ -39,7 +42,7 @@ def main() -> None:
     print("\n" + "=" * 50)
     print("GERADOR DE SENHAS SEGURAS")
     print("=" * 50 + "\n")
-    
+
     while True:
         try:
             quantidade = int(input("Quantas senhas você quer gerar? "))
@@ -48,21 +51,23 @@ def main() -> None:
             print("[AVISO] Por favor, digite um número entre 1 e 20.")
         except ValueError:
             print("[ERRO] Entrada inválida! Digite apenas números.")
-    
+
     comprimento_input = input("Qual o tamanho da senha? (padrão: 12): ")
     comprimento = validar_comprimento(comprimento_input)
-    
-    especiais = input("Incluir caracteres especiais? (s/n) [padrão: s]: ").lower().strip()
+
+    especiais = (
+        input("Incluir caracteres especiais? (s/n) [padrão: s]: ").lower().strip()
+    )
     usar_especiais = especiais not in ['n', 'nao', 'não']
-    
+
     print("\n" + "=" * 50)
     print("SENHAS GERADAS:")
     print("=" * 50)
-    
+
     for i in range(quantidade):
         senha = gerar_senha(comprimento, usar_especiais)
         print(f"{i + 1}. {senha}")
-    
+
     print("=" * 50)
     print("\n[DICA] Guarde suas senhas em um local seguro!")
     print("[AVISO] Nunca compartilhe suas senhas!\n")

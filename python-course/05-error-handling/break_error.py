@@ -7,5 +7,3 @@ os.system('cls')
 
 idade = int(input("Sua idade: "))  # se não for número -> ValueError
 print("Ano que vem:",idade + 1)
-
-

@@ -10,5 +10,5 @@ while True:
         break
     compras.append(produto)
     produto = input("Digite o produto da lista ou 0 para encerrar: ")
-    
+
 print(compras)

@@ -8,7 +8,7 @@ os.system('cls')
 # ==========================================
 
 div_int = 7 // 2
-resto = 7 % 2 
+resto = 7 % 2
 resto2 = 20 % 5
 
 print("Divisão Inteira:", div_int)

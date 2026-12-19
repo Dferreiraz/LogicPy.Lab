@@ -42,7 +42,7 @@ Um simulador de caixa eletrônico desenvolvido em Python, executado diretamente 
 2. Acesse a pasta do projeto:
 
    ```bash
-   cd LogicPy.Lab/atm
+   cd LogicPy.Lab/practice-projects/atm
    ```
 
 3. Execute o arquivo principal:

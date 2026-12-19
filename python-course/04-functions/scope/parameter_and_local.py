@@ -1,7 +1,7 @@
 import os
 os.system('cls')
 
-""" 
+"""
 Exemplo 05 - Nível Fácil
 Os PARÂMETROS também são variáveis locais: existem só durante a função.
 """

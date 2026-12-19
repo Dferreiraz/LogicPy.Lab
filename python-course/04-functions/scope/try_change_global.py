@@ -1,7 +1,7 @@
 import os
 os.system('cls')
 
-""" 
+"""
 Exemplo 07 - Nível: Médio
 Atribuir a uma variável DENTRO da função cria uma LOCAL nova,
 mesmo que exista uma GLOBAL com o mesmo nome. A GLOBAL NÃO muda!

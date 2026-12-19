@@ -2,7 +2,7 @@ import os
 os.system('cls')
 
 # Tem mais de 18 anos
-# Tem CNH 
+# Tem CNH
 
 idade = 18
 tem_cnh = False

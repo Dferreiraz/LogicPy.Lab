@@ -17,8 +17,8 @@ Reusable blocks of code: defining, calling, receiving parameters and returning v
 
 | File | Topic |
 |---|---|
-| `first_function().py` | First function called inside a `for` |
-| `function_ with_argument.py` | Function with one parameter |
+| `first_function.py` | First function called inside a `for` |
+| `function_with_argument.py` | Function with one parameter |
 | `multiple_arguments.py` | Function with two parameters |
 | `function_with_return.py` | `return` of a calculated value |
 | `function_with_decision.py` | Function returning a boolean used in `if` |

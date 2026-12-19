@@ -7,8 +7,8 @@ os.system('cls')
 # print(9 ** 0.5) # -> 3.0
 
 pot1 = 2 ** 3
-pot2 = 2 ** 64  
-pot3 = 9 ** 0.5 
+pot2 = 2 ** 64
+pot3 = 9 ** 0.5
 
 print("1° Potência:", pot1)
 print("2° Potência:", pot2)

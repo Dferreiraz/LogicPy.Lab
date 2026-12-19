@@ -10,6 +10,6 @@ nome="inexistente.txt"
 try:
     with open(nome,"r", encoding="utf-8") as arquivo:
         print(arquivo.read())
-except:
+except FileNotFoundError:
     print(f"O arquivo '{nome}' não foi encontrado.")
     print("Verifique o nome e tente novamente.")

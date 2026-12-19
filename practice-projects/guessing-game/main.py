@@ -43,7 +43,7 @@ def jogar() -> None:
             print("[DICA] Errou! O número secreto é MAIOR.")
         else:
             print("[DICA] Errou! O número secreto é MENOR.")
-        
+
         if tentativas % 5 == 0:
             distancia = abs(palpite - numero_secreto)
             if distancia <= 10:
@@ -58,14 +58,17 @@ def jogar() -> None:
 def main() -> None:
     """Ponto de entrada do programa."""
     jogar()
-    
+
     while True:
         jogar_novamente = input("\nJogar novamente? (s/n): ").lower().strip()
         if jogar_novamente in ['s', 'sim']:
             print("\n" + "=" * 50)
             jogar()
         elif jogar_novamente in ['n', 'nao', 'não']:
-            print("\n[SISTEMA] Obrigado por jogar o LogicPy Guessing Game! Até a próxima!")
+            print(
+                "\n[SISTEMA] Obrigado por jogar o LogicPy Guessing Game! "
+                "Até a próxima!"
+            )
             break
         else:
             print("[AVISO] Por favor, digite 's' para sim ou 'n' para não.")

@@ -80,9 +80,24 @@ def desenhar_meteoro(met):
     pygame.draw.polygon(tela, (175, 165, 160), pontos, 2)      # Borda iluminada
 
     # Crateras internas
-    pygame.draw.circle(tela, (80, 72, 68), (int(cx - r * 0.30), int(cy - r * 0.20)), max(3, int(r * 0.28)))
-    pygame.draw.circle(tela, (80, 72, 68), (int(cx + r * 0.32), int(cy + r * 0.25)), max(2, int(r * 0.20)))
-    pygame.draw.circle(tela, (90, 82, 78), (int(cx - r * 0.15), int(cy + r * 0.45)), max(2, int(r * 0.14)))
+    pygame.draw.circle(
+        tela,
+        (80, 72, 68),
+        (int(cx - r * 0.30), int(cy - r * 0.20)),
+        max(3, int(r * 0.28)),
+    )
+    pygame.draw.circle(
+        tela,
+        (80, 72, 68),
+        (int(cx + r * 0.32), int(cy + r * 0.25)),
+        max(2, int(r * 0.20)),
+    )
+    pygame.draw.circle(
+        tela,
+        (90, 82, 78),
+        (int(cx - r * 0.15), int(cy + r * 0.45)),
+        max(2, int(r * 0.14)),
+    )
 
 rodando = True
 while rodando:
@@ -119,13 +134,22 @@ while rodando:
         desenhar_meteoro(met)
 
     # Nave anterior (triângulo simples):
-    # pygame.draw.polygon(tela, AZUL, [(nave.centerx, nave.top), (nave.left, nave.bottom), (nave.right, nave.bottom)])
+    # pygame.draw.polygon(
+    #     tela,
+    #     AZUL,
+    #     [
+    #         (nave.centerx, nave.top),
+    #         (nave.left, nave.bottom),
+    #         (nave.right, nave.bottom),
+    #     ],
+    # )
     desenhar_nave()
 
     if escudo_ligado: # bolha de escudo ao redor da nave
         pygame.draw.circle(tela, (120, 200, 255), nave.center, 42, 3)
         restante = (escudo_ate - agora) // 1000 + 1
-        tela.blit(fonte.render(f"Escudo: {restante}s", True, (120, 200, 255)), (L - 170, 12))
+        texto_escudo = fonte.render(f"Escudo: {restante}s", True, (120, 200, 255))
+        tela.blit(texto_escudo, (L - 170, 12))
 
     tela.blit(fonte.render(f"Vidas: {vidas}", True, (255, 110, 110)), (15, 12))
     tela.blit(fonte.render("ESPAÇO = escudo", True, (210, 210, 210)), (15, A - 34))

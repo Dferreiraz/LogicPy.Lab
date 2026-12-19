@@ -7,5 +7,5 @@ if nota >= 7:
     print("Aprovado")
 elif nota >= 5:
     print("Recuperação")
-else: 
+else:
     print("Reprovado")

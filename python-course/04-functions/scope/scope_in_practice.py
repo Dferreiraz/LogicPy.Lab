@@ -1,7 +1,7 @@
 import os
 os.system('cls')
 
-""" 
+"""
 Exemplo 10 - Nível: Avançado (para o nível da aula)
 Juntando tudo: uma constante global + funções que só usam locais.
 cada Função é uma "caixinha" independente, fácil de entender e testar.
