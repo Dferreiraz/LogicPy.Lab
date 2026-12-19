@@ -66,19 +66,19 @@ def main() -> None:
     print("=" * 40)
     print("Instruções: As posições são numeradas de 1 a 9,")
     print("da esquerda para a direita, de cima para baixo.")
-    
+
     while True:
         tabuleiro = criar_tabuleiro()
         jogador_atual = "X"
         jogo_ativo = True
-        
+
         print("\n[SISTEMA] Novo jogo iniciado!")
-        
+
         while jogo_ativo:
             exibir_tabuleiro(tabuleiro)
             indice = obter_jogada(tabuleiro, jogador_atual)
             tabuleiro[indice] = jogador_atual
-            
+
             if verificar_vencedor(tabuleiro, jogador_atual):
                 exibir_tabuleiro(tabuleiro)
                 print(f"[SUCESSO] Jogador {jogador_atual} venceu!")
@@ -89,9 +89,12 @@ def main() -> None:
                 jogo_ativo = False
             else:
                 jogador_atual = "O" if jogador_atual == "X" else "X"
-                
+
         if not jogar_novamente():
-            print("\n[SISTEMA] Obrigado por jogar LogicPy Jogo da velha! Até a próxima.")
+            print(
+                "\n[SISTEMA] Obrigado por jogar LogicPy Jogo da velha! "
+                "Até a próxima."
+            )
             break
 
 if __name__ == "__main__":

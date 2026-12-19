@@ -9,7 +9,10 @@ m4 = 100.00
 print("="*30)
 print("\tEscola Tio Sam")
 print("="*30)
-print("escola o nível: \n 1 para Nível I \n 2 para Nível II \n 3 para Nível III \n 4 para Nível IV")
+print(
+    "escola o nível: \n 1 para Nível I \n 2 para Nível II \n"
+    " 3 para Nível III \n 4 para Nível IV"
+)
 print("="*30)
 
 nivel = input("Digite o nível: ")

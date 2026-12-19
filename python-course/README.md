@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3.x">
   <img src="https://img.shields.io/badge/Instituição-SENAI%20Frederico%20Jacob-red" alt="SENAI Frederico Jacob">
   <img src="https://img.shields.io/badge/Conteúdo-Acadêmico-blue" alt="Conteúdo acadêmico">
-  <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-orange" alt="Status">
+  <img src="https://img.shields.io/badge/Status-Curso%20conclu%C3%ADdo-brightgreen" alt="Status">
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@ A organização segue uma sequência progressiva, partindo da configuração do 
 - Desenvolver o raciocínio lógico e a resolução de problemas.
 - Explorar diferentes estruturas de dados e recursos da linguagem.
 - Aprender a estruturar e organizar aplicações.
-- Aplicar conceitos de programação orientada a objetos.
+- Aplicar conceitos de programação orientada a objetos (roadmap futuro).
 - Desenvolver projetos práticos utilizando os conhecimentos adquiridos.
 - Documentar a evolução do aprendizado ao longo da formação.
 
@@ -61,12 +61,12 @@ O conteúdo está organizado em módulos, seguindo uma progressão dos fundament
 | **04 — Functions** | Funções, parâmetros, argumentos, retornos e escopo de variáveis. | Concluído |
 | **05 — Error Handling** | Exceções, tratamento de erros e validações. | Concluído |
 | **06 — Files and Data** | Arquivos e persistência de informações. | Concluído |
-| **07 — Libraries and APIs** | Bibliotecas externas, dependências e APIs (Pygame). | Concluído |
-| **08 — Modules and Packages** | Módulos, pacotes e organização do código. | Pendente |
-| **09 — Object-Oriented Programming** | Classes, objetos, atributos, métodos e OOP. | Pendente |
-| **10 — Advanced Python** | Recursos e conceitos avançados de Python. | Pendente |
+| **07 — Libraries and APIs** | Bibliotecas externas, dependências e APIs (Pygame). | Concluído — aprofundamento em estudo autônomo |
+| **08 — Modules and Packages** | Módulos, pacotes e organização do código. | Roadmap futuro |
+| **09 — Object-Oriented Programming** | Classes, objetos, atributos, métodos e OOP. | Roadmap futuro |
+| **10 — Advanced Python** | Recursos e conceitos avançados de Python. | Roadmap futuro |
 
-> **Status:** os módulos 00 a 07 já possuem material registrado no repositório; os módulos 08 a 10 permanecem planejados.
+> **Status:** a base do curso (módulos 00 a 07) está concluída e registrada no repositório. O aprofundamento do módulo 07 e os módulos 08 a 10 compõem uma etapa de estudo autônomo / roadmap futuro.
 
 ---
 

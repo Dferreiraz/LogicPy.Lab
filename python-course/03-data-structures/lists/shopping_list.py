@@ -4,7 +4,10 @@ os.system('cls')
 """
 # Minha versão:
 
-lista = ["Batata", "Arroz", "Feijão", "Cenoura", "Banana", "Alho", "Óleo", "Batata Palha", "Tomate"]
+lista = [
+    "Batata", "Arroz", "Feijão", "Cenoura", "Banana",
+    "Alho", "Óleo", "Batata Palha", "Tomate",
+]
 
 cont = 0
 

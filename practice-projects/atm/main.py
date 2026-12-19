@@ -45,27 +45,27 @@ def sacar(saldo: float) -> float:
     """Realiza a operação de saque com validação de saldo."""
     print("\n--- SAQUE ---")
     valor = obter_valor("Quanto deseja sacar? R$ ")
-    
+
     if valor > saldo:
         print("[ERRO] Saldo insuficiente! Operação cancelada.")
     else:
         saldo -= valor
         print(f"[SUCESSO] Saque de R$ {valor:.2f} realizado com sucesso!")
-        
+
     return saldo
 
 def main() -> None:
     """Ponto de entrada do simulador de caixa eletrônico."""
     saldo = 1000.00
-    
+
     print("\n" + "=" * 40)
     print("Bem-vindo ao LogicPy Bank!")
     print(f"Saldo inicial: R$ {saldo:.2f}")
-    
+
     while True:
         exibir_menu()
         opcao = input("Escolha uma opção: ").strip()
-        
+
         if opcao == '1':
             consultar_saldo(saldo)
         elif opcao == '2':

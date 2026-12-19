@@ -33,7 +33,8 @@ while rodando:
                             (nave.right, nave.bottom)
                         ])
     tela.blit(fonte.render(f"Tema: {tema['nome']}", True, (255,255,255)), (15,12))
-    tela.blit(fonte.render("Aperte 1, 2 ou 3 para trocar", True, (210,210,210)), (15, A -34))
+    aviso = fonte.render("Aperte 1, 2 ou 3 para trocar", True, (210, 210, 210))
+    tela.blit(aviso, (15, A - 34))
 
     pygame.display.flip()
     clock.tick(60)

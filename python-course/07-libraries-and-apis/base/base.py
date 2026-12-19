@@ -10,7 +10,7 @@ while rodando:
         if evento.type == pygame.QUIT:
             rodando = False
 
-    tela.fill()
+    tela.fill((0, 0, 0))
     pygame.display.flip()
 
 pygame.quit()

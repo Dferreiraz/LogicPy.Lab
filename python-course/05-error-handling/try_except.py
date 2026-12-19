@@ -8,7 +8,5 @@ os.system('cls')
 try:
     idade = int(input("Sua idade: "))
     print("Ano que ve:",idade + 1)
-except:
+except ValueError:
     print("Esse não é um número válido")
-
-

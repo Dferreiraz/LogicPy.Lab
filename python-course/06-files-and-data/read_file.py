@@ -7,4 +7,3 @@ with open("saudacao.txt", "r" , encoding="utf-8") as arquivo:
 
 print("Conteúdo do arquivo.")
 print(conteudo)
-

@@ -1,4 +1,4 @@
-import os 
+import os
 os.system('cls')
 
 print(True and (False or True))

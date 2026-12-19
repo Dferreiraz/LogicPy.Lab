@@ -6,10 +6,10 @@ import os
 os.system('cls')
 
 try:
-    a = float(input("Numerador: ")) 
+    a = float(input("Numerador: "))
     b = float(input("Denominador: "))
-    print ("Resultado:", a / b)
+    print("Resultado:", a / b)
 except ValueError:
-    print ("Digite apenas números.")
+    print("Digite apenas números.")
 except ZeroDivisionError:
-    print("Não dá para dividir por zero..") 
+    print("Não dá para dividir por zero.")

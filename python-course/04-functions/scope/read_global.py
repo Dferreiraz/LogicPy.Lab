@@ -1,7 +1,7 @@
 import os
 os.system('cls')
 
-""" 
+"""
 Exemplo 06 - Nível: Médio
 Funções diferentes podem LER a mesma variável global.
 """

@@ -42,7 +42,7 @@ Um jogo da velha desenvolvido em Python e executado diretamente no terminal (CLI
 2. Acesse a pasta do projeto:
 
    ```bash
-   cd LogicPy.Lab/tic-tac-toe
+   cd LogicPy.Lab/practice-projects/tic-tac-toe
    ```
 
 3. Execute o arquivo principal:

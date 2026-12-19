@@ -53,7 +53,7 @@ O diretório reúne projetos independentes, cada um com objetivos e conceitos es
 | Projeto | Descrição | Principais conceitos |
 |---|---|---|
 | **Guessing Game** | Jogo de adivinhação em que o usuário precisa descobrir um número gerado aleatoriamente. | `while`, condicionais, módulo `random` e validações. |
-| **Password Manager** | Aplicação para praticar o gerenciamento de credenciais e a manipulação de informações. | Strings, dicionários, funções e conceitos básicos de segurança. |
+| **Password Manager** | Gerador de senhas aleatórias com quantidade, comprimento e caracteres especiais configuráveis. | Strings, módulos `random` e `string`, funções, parâmetros e validação. |
 | **ATM Simulator** | Simulador de caixa eletrônico com operações bancárias básicas. | Regras de negócio, condicionais, funções e controle de saldo. |
 | **Tic-Tac-Toe** | Implementação do jogo da velha com controle de turnos e identificação de resultados. | Listas, laços de repetição, algoritmos e lógica de jogos. |
 

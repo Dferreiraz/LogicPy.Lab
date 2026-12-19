@@ -42,7 +42,7 @@ Um jogo de adivinhação desenvolvido em Python e executado diretamente no termi
 2. Acesse a pasta do projeto:
 
    ```bash
-   cd LogicPy.Lab/guessing-game
+   cd LogicPy.Lab/practice-projects/guessing-game
    ```
 
 3. Execute o arquivo principal:

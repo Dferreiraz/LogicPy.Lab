@@ -1,0 +1,37 @@
+[project]
+name = "logicpy-lab"
+version = "0.1.0"
+description = "Laboratório de lógica de programação e desenvolvimento com Python."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Davi Roberto de Almeida Ferreira" }]
+dependencies = ["pygame"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+extend-exclude = [".venv", "__pycache__"]
+
+[tool.ruff.lint]
+select = [
+    "E",  # PEP 8 errors
+    "W",  # PEP 8 warnings
+    "F",  # Pyflakes
+    "I",  # isort
+    "B",  # flake8-bugbear
+    "UP", # pyupgrade
+    "N",  # pep8-naming
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[tool.pyright]
+typeCheckingMode = "basic"
+exclude = [".venv", "__pycache__"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

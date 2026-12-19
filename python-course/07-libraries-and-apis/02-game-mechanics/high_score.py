@@ -89,10 +89,22 @@ while rodando:
     tela.fill((12,14,28))
     for estrela in estrelas:
         cx, cy = estrela.center
-        pygame.draw.polygon(tela, AMARELO, [(cx, cy-12), (cx+12,cy), (cx, cy+12), (cx-12,cy)])
+        pygame.draw.polygon(
+            tela,
+            AMARELO,
+            [(cx, cy - 12), (cx + 12, cy), (cx, cy + 12), (cx - 12, cy)],
+        )
 
     # Nave anterior (triângulo simples):
-    # pygame.draw.polygon(tela, (90,170,240), [(nave.centerx, nave.top), (nave.left, nave.bottom), (nave.right, nave.bottom)])
+    # pygame.draw.polygon(
+    #     tela,
+    #     (90, 170, 240),
+    #     [
+    #         (nave.centerx, nave.top),
+    #         (nave.left, nave.bottom),
+    #         (nave.right, nave.bottom),
+    #     ],
+    # )
     desenhar_nave()
 
     tela.blit(fonte.render(f"Pontos: {placar}", True, (255, 255, 255)), (15, 12))

@@ -1,10 +1,10 @@
-import os 
+import os
 os.system('cls')
 
 """
 Exeplo 02 - Nível iniciante
 A Variável local "não vaza" para fora. Tentar usá-la fora dá erro
-(A linha do erro está comentada para o programa rodar.) 
+(A linha do erro está comentada para o programa rodar.)
 """
 
 def calcular():

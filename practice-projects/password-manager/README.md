@@ -43,7 +43,7 @@ Uma aplicação de linha de comando (CLI) desenvolvida em Python para gerar senh
 2. Acesse a pasta do projeto:
 
    ```bash
-   cd LogicPy.Lab/password-manager
+   cd LogicPy.Lab/practice-projects/password-manager
    ```
 
 3. Execute o arquivo principal:

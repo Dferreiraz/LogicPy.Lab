@@ -4,7 +4,7 @@
 try:
     n = int(input("Número: "))
 except ValueError:
-    print ("Não era número.")
+    print("Não era número.")
 else:
     print("Deu certo! O número é ", n)
 finally:

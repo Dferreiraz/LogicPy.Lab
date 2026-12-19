@@ -2,7 +2,7 @@ import os
 os.system('cls')
 
 print("=" * 34)
-print ("     AMBIENTE DESENVOLVIMENTO")
+print("     AMBIENTE DESENVOLVIMENTO")
 print("        PRONTO PARA USO.")
 print("=" * 34)
 print()

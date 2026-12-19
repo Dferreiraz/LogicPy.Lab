@@ -11,4 +11,3 @@ elif idade < 60:
     print("Você é um Adulto")
 else:
     print("Você é um idoso")
-

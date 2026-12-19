@@ -2,7 +2,7 @@ import os
 os.system('cls')
 
 aluno = {
-    "nome": "Davi", 
+    "nome": "Davi",
     "idade": 18
     }
 

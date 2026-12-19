@@ -1,7 +1,7 @@
-import os 
+import os
 os.system('cls')
 
-""" 
+"""
 Exemplo 03 - Nível: Fácil
 Uma variável criada FORA de todas as funções é GLOBAL.
 As funçõesconseguem LER o valor dela.

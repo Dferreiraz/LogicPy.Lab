@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3.x">
   <img src="https://img.shields.io/badge/Estrutura-Estudos%20e%20Projetos-blue" alt="Estudos e projetos">
-  <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-orange" alt="Status">
+  <img src="https://img.shields.io/badge/Status-Curso%20conclu%C3%ADdo-brightgreen" alt="Status">
 </p>
 
 <p align="center">
@@ -75,7 +75,18 @@ O diretório [`python-course/`](./python-course/) reúne os exercícios e exempl
 | **06 — Files and Data** | Leitura, escrita e acréscimo de conteúdo em arquivos, persistência de informações e tratamento de erros de arquivo. | [Ver módulo](./python-course/06-files-and-data/) |
 | **07 — Libraries and APIs** | Introdução ao Pygame, criação de janelas, eventos, desenho, movimento, colisões, elementos de jogo e gerenciamento de estado. | [Ver módulo](./python-course/07-libraries-and-apis/) |
 
-Os módulos **00 a 07 possuem material registrado** no repositório. O planejamento de conteúdos futuros pode ser acompanhado no [README do Python Course](./python-course/README.md).
+Os módulos **00 a 07 estão concluídos** e possuem material registrado no repositório. O planejamento de conteúdos futuros pode ser acompanhado no [README do Python Course](./python-course/README.md).
+
+### 🗺️ Roadmap de estudo autônomo
+
+Os módulos **00 a 07** representam a base do curso, já concluída. O aprofundamento do módulo 07 e os temas seguintes seguem como estudo autônomo, fora da carga horária do curso:
+
+| Etapa | Tema | Status |
+|---|---|---|
+| **07 (aprofundamento)** | Mais mecânicas de jogos, estados e organização com Pygame | Estudo autônomo |
+| **08** | Modules and Packages | Roadmap futuro |
+| **09** | Object-Oriented Programming | Roadmap futuro |
+| **10** | Advanced Python | Roadmap futuro |
 
 ### 🎮 Estudos com Pygame
 
@@ -260,7 +271,12 @@ A árvore abaixo representa os diretórios e arquivos versionados na branch prin
 
 ```text
 LogicPy.Lab/
+├── .editorconfig
+├── .gitattributes
+├── .gitignore
+├── LICENSE
 ├── README.md
+├── pyproject.toml
 ├── personal-projects/
 │   └── README.md
 ├── practice-projects/
@@ -375,8 +391,8 @@ LogicPy.Lab/
     ├── 04-functions/
     │   ├── README.md
     │   ├── calculator_with_function.py
-    │   ├── first_function().py
-    │   ├── function_ with_argument.py
+    │   ├── first_function.py
+    │   ├── function_with_argument.py
     │   ├── function_with_decision.py
     │   ├── function_with_return.py
     │   ├── multiple_arguments.py
@@ -418,6 +434,7 @@ LogicPy.Lab/
     │   └── write_file.py
     ├── 07-libraries-and-apis/
     │   ├── 01-pygame-fundamentals/
+    │   │   ├── README.md
     │   │   ├── change_color.py
     │   │   ├── draw_on_click.py
     │   │   ├── flag.py
@@ -426,12 +443,14 @@ LogicPy.Lab/
     │   │   ├── move_square.py
     │   │   └── window.py
     │   ├── 02-game-mechanics/
+    │   │   ├── README.md
     │   │   ├── golden_star.py
     │   │   ├── high_score.py
     │   │   ├── shield.py
     │   │   └── themes_and_colors.py
     │   ├── README.md
     │   ├── base/
+    │   │   ├── README.md
     │   │   └── base.py
     │   └── requirements.txt
     └── README.md
