@@ -21,7 +21,7 @@ the frame rate.
 From the repository root:
 
 ```bash
-python python-course/07-libraries-and-apis/01-pygame-fundamentals/window.py
+python python-course/07-libraries-and-apis/pygame/01-pygame-fundamentals/window.py
 ```
 
-Requires `pygame` (see [`requirements.txt`](../requirements.txt)).
+Requires `pygame` (see [`requirements.txt`](../../requirements.txt)).

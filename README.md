@@ -261,7 +261,7 @@ python -m pip install -r python-course/07-libraries-and-apis/requirements.txt
 Depois, execute um dos arquivos do módulo, por exemplo:
 
 ```bash
-python python-course/07-libraries-and-apis/01-pygame-fundamentals/window.py
+python python-course/07-libraries-and-apis/pygame/01-pygame-fundamentals/window.py
 ```
 
 > **Observação:** dependendo do sistema operacional e da instalação do Python, utilize `python3` no lugar de `python`. Os caminhos acima consideram que os comandos são executados a partir da raiz do repositório.
@@ -436,32 +436,33 @@ LogicPy.Lab/
     │   ├── save_name.py
     │   └── write_file.py
     ├── 07-libraries-and-apis/
-    │   ├── 01-pygame-fundamentals/
-    │   │   ├── README.md
-    │   │   ├── change_color.py
-    │   │   ├── draw_on_click.py
-    │   │   ├── flag.py
-    │   │   ├── geometric_shapes.py
-    │   │   ├── key_event.py
-    │   │   ├── move_square.py
-    │   │   └── window.py
-    │   ├── 02-game-mechanics/
-    │   │   ├── README.md
-    │   │   ├── golden_star.py
-    │   │   ├── high_score.py
-    │   │   ├── shield.py
-    │   │   └── themes_and_colors.py
-    │   ├── 03-advanced-mechanics/
-    │   │   ├── README.md
-    │   │   ├── difficulty.py
-    │   │   ├── game_states.py
-    │   │   ├── invulnerability.py
-    │   │   ├── persistent_score.py
-    │   │   └── sound_and_feedback.py
     │   ├── README.md
-    │   ├── base/
-    │   │   ├── README.md
-    │   │   └── base.py
+    │   ├── pygame/
+    │   │   ├── 01-pygame-fundamentals/
+    │   │   │   ├── README.md
+    │   │   │   ├── change_color.py
+    │   │   │   ├── draw_on_click.py
+    │   │   │   ├── flag.py
+    │   │   │   ├── geometric_shapes.py
+    │   │   │   ├── key_event.py
+    │   │   │   ├── move_square.py
+    │   │   │   └── window.py
+    │   │   ├── 02-game-mechanics/
+    │   │   │   ├── README.md
+    │   │   │   ├── golden_star.py
+    │   │   │   ├── high_score.py
+    │   │   │   ├── shield.py
+    │   │   │   └── themes_and_colors.py
+    │   │   ├── 03-advanced-mechanics/
+    │   │   │   ├── README.md
+    │   │   │   ├── difficulty.py
+    │   │   │   ├── game_states.py
+    │   │   │   ├── invulnerability.py
+    │   │   │   ├── persistent_score.py
+    │   │   │   └── sound_and_feedback.py
+    │   │   └── base/
+    │   │       ├── README.md
+    │   │       └── base.py
     │   └── requirements.txt
     ├── projects/
     │   └── guardiao-estelar/

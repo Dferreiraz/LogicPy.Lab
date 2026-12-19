@@ -19,7 +19,7 @@ combines. Every file runs on its own.
 From the repository root, with `pygame` installed:
 
 ```bash
-python python-course/07-libraries-and-apis/03-advanced-mechanics/invulnerability.py
+python python-course/07-libraries-and-apis/pygame/03-advanced-mechanics/invulnerability.py
 ```
 
 Replace the file name with any other demo from the table.

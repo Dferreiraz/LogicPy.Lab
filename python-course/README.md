@@ -87,9 +87,11 @@ python-course/
 ├── 05-error-handling/
 ├── 06-files-and-data/
 ├── 07-libraries-and-apis/
-│   ├── 01-pygame-fundamentals/
-│   ├── 02-game-mechanics/
-│   ├── 03-advanced-mechanics/
+│   ├── pygame/
+│   │   ├── 01-pygame-fundamentals/
+│   │   ├── 02-game-mechanics/
+│   │   ├── 03-advanced-mechanics/
+│   │   └── base/
 │   └── requirements.txt
 └── projects/
     └── guardiao-estelar/

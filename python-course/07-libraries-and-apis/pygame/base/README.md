@@ -15,7 +15,7 @@ event and close the window.
 From the repository root:
 
 ```bash
-python python-course/07-libraries-and-apis/base/base.py
+python python-course/07-libraries-and-apis/pygame/base/base.py
 ```
 
-Requires `pygame` (see [`requirements.txt`](../requirements.txt)).
+Requires `pygame` (see [`requirements.txt`](../../requirements.txt)).

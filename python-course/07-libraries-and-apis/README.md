@@ -1,6 +1,9 @@
 # 07 - Libraries and APIs
 
-Pygame module - Python course lessons 12 to 14. Lesson 14 has no registered material.
+This module is organized by library, starting with [`pygame/`](pygame/).
+Pygame covers Python course lessons 12 to 14; lesson 14 has no registered
+material. `requirements.txt` and this README stay at the module root so new
+library folders can be added as siblings.
 
 ## What I learned
 
@@ -17,28 +20,41 @@ Pygame module - Python course lessons 12 to 14. Lesson 14 has no registered mate
 - Random spawning of objects
 - Organizing data with lists and dictionaries (items and themes)
 
+## Structure
+
+```text
+07-libraries-and-apis/
+├── README.md
+├── requirements.txt
+└── pygame/
+    ├── 01-pygame-fundamentals/
+    ├── 02-game-mechanics/
+    ├── 03-advanced-mechanics/
+    └── base/
+```
+
 ## Files
 
 | File | Purpose |
 |---|---|
-| `base/base.py` | Minimal Pygame skeleton: init, window, game loop and quit event |
-| `01-pygame-fundamentals/window.py` | Creates a window, sets the caption, defines colors and fills the screen |
-| `01-pygame-fundamentals/move_square.py` | Moves a square with the arrow keys and limits FPS with `Clock` |
-| `01-pygame-fundamentals/change_color.py` | Changes the background color on `SPACE` / `ESCAPE` |
-| `01-pygame-fundamentals/flag.py` | Draws a flag with polygon, circle and line |
-| `01-pygame-fundamentals/draw_on_click.py` | Stores mouse click positions and draws circles |
-| `01-pygame-fundamentals/key_event.py` | Closes the loop on `ESCAPE` (`KEYDOWN`) |
-| `01-pygame-fundamentals/geometric_shapes.py` | Draws a rectangle, a circle and a line |
-| `02-game-mechanics/shield.py` | Mini-game with ship, meteors, collision, lives and a timed shield |
-| `02-game-mechanics/golden_star.py` | Item types with different values, rarity and score |
-| `02-game-mechanics/high_score.py` | Tracks the session high score and resets it with `R` |
-| `02-game-mechanics/themes_and_colors.py` | Switches color themes stored in a dictionary |
+| `pygame/base/base.py` | Minimal Pygame skeleton: init, window, game loop and quit event |
+| `pygame/01-pygame-fundamentals/window.py` | Creates a window, sets the caption, defines colors and fills the screen |
+| `pygame/01-pygame-fundamentals/move_square.py` | Moves a square with the arrow keys and limits FPS with `Clock` |
+| `pygame/01-pygame-fundamentals/change_color.py` | Changes the background color on `SPACE` / `ESCAPE` |
+| `pygame/01-pygame-fundamentals/flag.py` | Draws a flag with polygon, circle and line |
+| `pygame/01-pygame-fundamentals/draw_on_click.py` | Stores mouse click positions and draws circles |
+| `pygame/01-pygame-fundamentals/key_event.py` | Closes the loop on `ESCAPE` (`KEYDOWN`) |
+| `pygame/01-pygame-fundamentals/geometric_shapes.py` | Draws a rectangle, a circle and a line |
+| `pygame/02-game-mechanics/shield.py` | Mini-game with ship, meteors, collision, lives and a timed shield |
+| `pygame/02-game-mechanics/golden_star.py` | Item types with different values, rarity and score |
+| `pygame/02-game-mechanics/high_score.py` | Tracks the session high score and resets it with `R` |
+| `pygame/02-game-mechanics/themes_and_colors.py` | Switches color themes stored in a dictionary |
 
 ## Advanced mechanics (autonomous study)
 
-`03-advanced-mechanics/` adds five self-contained demos: invulnerability,
+`pygame/03-advanced-mechanics/` adds five self-contained demos: invulnerability,
 progressive difficulty, persistent score, game states and sound/feedback.
-See its [README](03-advanced-mechanics/README.md) for the file table.
+See its [README](pygame/03-advanced-mechanics/README.md) for the file table.
 
 ## Complete game
 

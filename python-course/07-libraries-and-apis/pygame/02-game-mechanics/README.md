@@ -18,7 +18,7 @@ dictionary.
 From the repository root:
 
 ```bash
-python python-course/07-libraries-and-apis/02-game-mechanics/shield.py
+python python-course/07-libraries-and-apis/pygame/02-game-mechanics/shield.py
 ```
 
-Requires `pygame` (see [`requirements.txt`](../requirements.txt)).
+Requires `pygame` (see [`requirements.txt`](../../requirements.txt)).
