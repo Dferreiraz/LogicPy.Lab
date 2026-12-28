@@ -25,3 +25,13 @@ Aula 11 - Part 1: Exception handling with try/except/else/finally.
 | `safe_calculator.py` | Two excepts in one block |
 | `valid_age.py` | Age validation with loop |
 | `custom_error.py` | `raise` with custom error + `except ... as e` |
+
+## Visual Proof (Screenshots)
+
+Screenshots generated from the real script output (source excerpt + terminal output) in [`docs/assets/python-course/05-error-handling/`](../../docs/assets/python-course/05-error-handling/).
+
+| Script | Preview |
+|---|---|
+| `safe_calculator.py` | ![Protected division capturing ZeroDivisionError when dividing 45 by 0](../../docs/assets/python-course/05-error-handling/05-safe-calculator.png) |
+| `valid_age.py` | ![Loop validation rejecting the word dezoito and accepting age 21](../../docs/assets/python-course/05-error-handling/05-valid-age.png) |
+| `custom_error.py` | ![Custom ValueError raised for negative age and captured with except as e](../../docs/assets/python-course/05-error-handling/05-custom-error.png) |

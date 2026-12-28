@@ -63,3 +63,9 @@ tic-tac-toe/
 ## Objetivo do Projeto
 
 Este projeto faz parte do **LogicPy.Lab**, um repositório dedicado à prática de lógica de programação e ao desenvolvimento de pequenos projetos utilizando Python. A proposta é consolidar os fundamentos da linguagem por meio de aplicações práticas e evolutivas.
+
+## Visual Proof (Screenshots)
+
+![Partida de jogo da velha vencida pelo jogador X com o tabuleiro completo e mensagem de sucesso](../../docs/assets/practice-projects/tic-tac-toe/tic-tac-toe.png)
+
+> Saída real do script capturada em [`docs/assets/practice-projects/tic-tac-toe/tic-tac-toe.png`](../../docs/assets/practice-projects/tic-tac-toe/tic-tac-toe.png).

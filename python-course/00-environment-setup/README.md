@@ -29,3 +29,13 @@ First module: preparing the development environment and running the first Python
 ## Known Issues
 
 - Every file calls `os.system('cls')`, which only works on Windows. On Linux/macOS the command is `clear`, so these scripts will not clear the terminal there.
+
+## Visual Proof (Screenshots)
+
+Screenshots generated from the real script output (source excerpt + terminal output) in [`docs/assets/python-course/00-environment-setup/`](../../docs/assets/python-course/00-environment-setup/).
+
+| Script | Preview |
+|---|---|
+| `welcome_banner.py` | ![Environment checklist banner with separators and ok items output by welcome_banner.py](../../docs/assets/python-course/00-environment-setup/00-welcome-banner.png) |
+| `version_python.py` | ![Python version details printed by version_python.py using sys.version and platform](../../docs/assets/python-course/00-environment-setup/00-version-python.png) |
+| `find_python.py` | ![Interpreter path shown by find_python.py using sys.executable](../../docs/assets/python-course/00-environment-setup/00-find-python.png) |

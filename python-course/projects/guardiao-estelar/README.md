@@ -71,3 +71,11 @@ python python-course/projects/guardiao-estelar/main.py
 - O áudio é opcional: se o mixer não iniciar, o jogo continua sem som.
 - Os desenhos da nave e dos meteoros vêm do material original do curso
   (`02-game-mechanics/shield.py`).
+
+## Visual Proof (Screenshots)
+
+![Menu inicial do Guardião Estelar com título, recorde e controles](../../../docs/assets/module-07/pygame/pygame-guardiao-estelar-menu.png)
+
+![Partida do Guardião Estelar com HUD, escudo ativo, estrelas e meteoros](../../../docs/assets/module-07/pygame/pygame-guardiao-estelar-gameplay.png)
+
+![Partida do Guardião Estelar pausada com overlay PAUSADO e instrução P para continuar](../../../docs/assets/projects/guardiao-estelar/guardiao-estelar-paused.png)
