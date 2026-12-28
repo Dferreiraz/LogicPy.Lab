@@ -48,5 +48,6 @@ agenda.txt
 inexistente.txt
 
 # --- Pygame / saídas locais ---
+high_score.json
 highscore.txt
 *.log

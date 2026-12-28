@@ -63,3 +63,9 @@ guessing-game/
 ## Objetivo do Projeto
 
 Este projeto faz parte do **LogicPy.Lab**, um repositório dedicado à prática de lógica de programação e ao desenvolvimento de pequenos projetos utilizando Python. A proposta é consolidar os fundamentos da linguagem por meio de aplicações práticas e evolutivas.
+
+## Visual Proof (Screenshots)
+
+![Jogo de adivinhação em execução: palpites 50, 25 e 42 com dicas de maior/menor e mensagem de sucesso](../../docs/assets/practice-projects/guessing-game/guessing-game.png)
+
+> Saída real do script capturada em [`docs/assets/practice-projects/guessing-game/guessing-game.png`](../../docs/assets/practice-projects/guessing-game/guessing-game.png).

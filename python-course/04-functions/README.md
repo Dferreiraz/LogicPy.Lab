@@ -29,3 +29,13 @@ Reusable blocks of code: defining, calling, receiving parameters and returning v
 ## Subfolders
 
 - `scope/` - local and global variables, the `global` keyword and best practices (own README).
+
+## Visual Proof (Screenshots)
+
+Screenshots generated from the real script output (source excerpt + terminal output) in [`docs/assets/python-course/04-functions/`](../../docs/assets/python-course/04-functions/).
+
+| Script | Preview |
+|---|---|
+| `calculator_with_function.py` | ![Calculator where each operation is a function, showing 18 divided by 6 equals 3.0](../../docs/assets/python-course/04-functions/04-calculator-with-function.png) |
+| `print_vs_return.py` | ![Comparison between printing a result and returning a value from a function](../../docs/assets/python-course/04-functions/04-print-vs-return.png) |
+| `scope/scope_in_practice.py` | ![Bill split with 10 percent service fee and scope in practice returning total and per person values](../../docs/assets/python-course/04-functions/04-scope-in-practice.png) |

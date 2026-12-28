@@ -130,3 +130,9 @@ Desenvolvido por **Davi Ferreira** como parte da jornada de aprendizado em progr
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
+
+---
+
+## Visual Proof (Screenshots)
+
+Ainda não há projetos pessoais adicionados a este diretório. Quando existirem, as capturas ficarão em [`docs/assets/personal-projects/`](../docs/assets/personal-projects/README.md), com uma subpasta por projeto.

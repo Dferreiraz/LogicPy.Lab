@@ -64,3 +64,9 @@ password-manager/
 ## Objetivo do Projeto
 
 Este projeto faz parte do **LogicPy.Lab**, um repositório dedicado à prática de lógica de programação e ao desenvolvimento de pequenos projetos utilizando Python. A proposta é consolidar os fundamentos da linguagem por meio de aplicações práticas e evolutivas.
+
+## Visual Proof (Screenshots)
+
+![Gerador de senhas exibindo três senhas de 16 caracteres com símbolos especiais](../../docs/assets/practice-projects/password-manager/password-manager.png)
+
+> Saída real do script capturada em [`docs/assets/practice-projects/password-manager/password-manager.png`](../../docs/assets/practice-projects/password-manager/password-manager.png).

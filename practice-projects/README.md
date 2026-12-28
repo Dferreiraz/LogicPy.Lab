@@ -211,3 +211,16 @@ Desenvolvido por **Davi Ferreira** como parte da jornada de aprendizado em lógi
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
+
+---
+
+## Visual Proof (Screenshots)
+
+Capturas reais da execução completa de cada aplicação CLI, com código-fonte e saída no terminal, organizadas em [`docs/assets/practice-projects/`](../docs/assets/practice-projects/).
+
+| Projeto | Preview |
+|---|---|
+| **ATM Simulator** | ![Simulador de caixa eletrônico com depósito e consulta de saldo](../docs/assets/practice-projects/atm/atm-simulator.png) |
+| **Guessing Game** | ![Jogo de adivinhação com dicas e acerto em três tentativas](../docs/assets/practice-projects/guessing-game/guessing-game.png) |
+| **Password Manager** | ![Gerador de senhas com três senhas de 16 caracteres](../docs/assets/practice-projects/password-manager/password-manager.png) |
+| **Tic-Tac-Toe** | ![Partida de jogo da velha vencida pelo jogador X](../docs/assets/practice-projects/tic-tac-toe/tic-tac-toe.png) |
